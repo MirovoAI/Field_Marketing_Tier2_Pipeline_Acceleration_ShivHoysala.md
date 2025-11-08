@@ -50,7 +50,7 @@ Tagline: *“Scaling Global Growth from Emerging Hubs.”*
 | Partner Pod | Function | Spend | % Budget | Impact |
 |--------------|-----------|--------|-----------|---------|
 | Brand Agency | Creative, design | ₹8–10L | 18% | Brand consistency |
-| Regional Partners | Venue & logistics | ₹50–55L | 55% | 350–600 attendees |
+| Regional Partners | Venue & logistics | ₹5–10L | 55% | 350–600 attendees |
 | NASSCOM / Local Chapters | Co-branding | ₹3–4L | 6% | +80 CXO attendees |
 | Sales Pods | SDR + AE | ₹8–9L | 10% | +15–20% conversion |
 | PR Partners | Coverage & amplification | ₹6–7L | 11% | +250K impressions |
